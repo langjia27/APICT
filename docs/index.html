@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APICT: Islamic Activity & Routine — ASSALAMUALAIKUM TAIWAN 2027</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <style>
+    :root { --maroon:#7A1318; --maroon-dark:#520B0F; --gold:#C89B3C; --bg:#FAF8F5; --card:#FFFFFF; --text:#1E242B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { background:linear-gradient(135deg,var(--maroon-dark),var(--maroon)); color:#fff; padding:3.4rem 1.4rem 2.7rem; text-align:center; border-bottom:4px solid var(--gold); }
+    .badge { display:inline-block; background:rgba(200,155,60,.18); border:1px solid var(--gold); color:var(--gold); padding:.35rem 1rem; border-radius:999px; font-weight:700; font-size:.82rem; letter-spacing:.06em; margin-bottom:1rem; }
+    header h1 { font-size:clamp(1.9rem,4vw,3rem); margin-bottom:.6rem; }
+    header p { max-width:780px; margin:0 auto; opacity:.92; }
+    .container { max-width:1040px; margin:0 auto; padding:2.2rem 1.2rem 4rem; }
+    section { margin-bottom:2.4rem; }
+    h2 { color:var(--maroon); font-size:1.5rem; margin-bottom:1rem; border-left:5px solid var(--gold); padding-left:.75rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+    .card { background:var(--card); border:1px solid #E2DACE; border-top:4px solid var(--gold); border-radius:12px; padding:1.25rem; box-shadow:0 6px 18px rgba(0,0,0,.04); }
+    .card h3 { color:var(--maroon); margin-bottom:.45rem; font-size:1.06rem; }
+    .legal-list { list-style:none; font-size:.94rem; }
+    .legal-list li { padding:.28rem 0; border-bottom:1px dashed #EAE2D6; }
+    .legal-list li:last-child { border-bottom:none; }
+    .quiz-box { background:#fff; border:1px solid var(--gold); border-radius:14px; padding:1.35rem; margin-bottom:1.1rem; }
+    .quiz-q { font-weight:700; color:var(--maroon-dark); margin-bottom:.85rem; font-size:1.04rem; }
+    .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.7rem; }
+    .opt-btn { text-align:left; padding:.8rem 1rem; border-radius:10px; border:1px solid #D8CFC2; background:var(--bg); cursor:pointer; transition:.2s; font-size:.95rem; }
+    .opt-btn:hover { border-color:var(--maroon); transform:translateY(-2px); }
+    .opt-btn.correct { background:#E7F4EC; border-color:#1B6B43; color:#1B6B43; font-weight:700; }
+    .opt-btn.wrong { background:#FDECEC; border-color:#B42318; color:#B42318; }
+    .feedback { margin-top:.8rem; padding:.75rem 1rem; border-radius:8px; display:none; font-size:.92rem; }
+    .social-btn { display:block; text-decoration:none; color:var(--text); background:#fff; border:1px solid var(--gold); border-radius:12px; padding:1.2rem; text-align:center; transition:.2s; }
+    .social-btn:hover { background:var(--maroon); color:#fff; transform:translateY(-3px); }
+    .social-btn strong { display:block; color:var(--gold); font-size:.82rem; letter-spacing:.05em; margin-bottom:.25rem; }
+    footer { text-align:center; padding:1.5rem; background:var(--maroon-dark); color:#E5DDD0; font-size:.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge hero-anim">ASSALAMUALAIKUM TAIWAN 2027  •  SESI III</div>
+    <h1 class="hero-anim">APICT: Islamic Activity & Routine</h1>
+    <p class="hero-anim">Association of Promotion Islamic Culture Taiwan — 台灣伊斯蘭文化促進協會 (Táiwān Yīsīlán Wénhuà Cùjìn Xiéhuì)</p>
+  </header>
+
+  <main class="container">
+    <section class="reveal">
+      <h2>Identitas & Legalitas Resmi APICT</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>台灣伊斯蘭文化促進協會</h3>
+          <p style="color:#7A1318;font-style:italic;margin-bottom:.6rem;">Táiwān Yīsīlán Wénhuà Cùjìn Xiéhuì</p>
+          <p style="font-size:.93rem;margin-bottom:.6rem;">本會名稱為台灣伊斯蘭文化促進協會。本會為依法設立、非以營利為目的之公益性社會團體，以弘揚社區精神、弘揚社區文化理念，並實踐伊斯蘭文化成為居民／公民的榜樣，為生活環境做出貢獻並產生積極影響為宗旨。</p>
+          <p style="font-size:.92rem;color:#5A626E;">Perkumpulan sosial nirlaba (non-profit) untuk kepentingan publik yang didirikan secara sah berdasarkan hukum Taiwan. Bertujuan menumbuhkan semangat dan budaya bermasyarakat, mengamalkan budaya Islam sebagai teladan bagi warga, serta memberi kontribusi dan dampak positif bagi lingkungan sekitar.</p>
+        </div>
+        <div class="card">
+          <h3>Data Registrasi Resmi (立案資訊)</h3>
+          <ul class="legal-list">
+            <li><strong>Singkatan:</strong> APICT (Association of Promotion Islamic Culture Taiwan)</li>
+            <li><strong>Jenis & Status:</strong> Perkumpulan Sosial (社會團體 • Shèhuì tuántǐ) • Terdaftar Resmi (已立案 • Yǐ lì'àn)</li>
+            <li><strong>No. Sertifikat:</strong> 1100024837</li>
+            <li><strong>Berdiri:</strong> 17 Januari 2021 (民國 110年01月17日)</li>
+            <li><strong>Ketua Umum:</strong> Danni / 丹尼 (Dānní) — Periode ke-2 (屆次: 2)</li>
+            <li><strong>Masa Jabatan:</strong> 24 Des 2023 – 23 Des 2026 (112年12月24日 ~ 115年12月23日)</li>
+            <li><strong>Alamat:</strong> 臺北市中正區忠孝東路1段152號12樓之5</li>
+            <li><strong>Email:</strong> <a href="mailto:info@apic.tw" style="color:#7A1318;">info@apic.tw</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>Sebaran Mahasiswa Aktif APICT (Grafik Interaktif)</h2>
+      <div class="card"><div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="9df0e5d4-3306-4de8-b553-0c0789033f22" class="plotly-graph-div" style="height:390px; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("9df0e5d4-3306-4de8-b553-0c0789033f22")) {                    Plotly.newPlot(                        "9df0e5d4-3306-4de8-b553-0c0789033f22",                        [{"customdata":["Taiwan","Taiwan","Taiwan","Taiwan","Taiwan","Sub-Wilayah","Sub-Wilayah"],"hovertemplate":"\u003cb\u003e%{x}\u003c\u002fb\u003e (%{customdata})\u003cbr\u003eMahasiswa Aktif: \u003cb\u003e%{y}\u003c\u002fb\u003e\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":["#1f77b4","#ff7f0e","#2ca02c","#d62728","#9467bd","#8c564b","#e377c2"]},"text":["7","4","2","4","2","6","2"],"textposition":"outside","x":["Taipei","Zhongli","Tainan","Kaohsiung","Taichung","Hongkong","China"],"y":[7,4,2,4,2,6,2],"type":"bar"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"shapes":[{"line":{"color":"#7A1318","dash":"dot","width":2},"type":"line","x0":4.5,"x1":4.5,"xref":"x","y0":0,"y1":1,"yref":"y domain"}],"font":{"family":"Segoe UI, sans-serif","color":"#1E242B"},"yaxis":{"range":[0,8.5],"dtick":1,"title":{"text":"Jumlah Mahasiswa"}},"margin":{"t":60,"l":45,"r":25,"b":45},"title":{"text":"Sebaran Mahasiswa Aktif APICT (Total: 27 — 19 Taiwan, 8 Sub-Wilayah)"},"paper_bgcolor":"#FAF8F5","plot_bgcolor":"#FAF8F5","xaxis":{"title":{"text":"Wilayah \u002f Kota"}},"height":390},                        {"responsive": true}                    )                };            </script>        </div></div>
+    </section>
+
+    <section class="reveal">
+      <h2>Mini-Quiz Interaktif Bahasa Mandarin</h2>
+      
+      <div class="quiz-box">
+        <div class="quiz-q">1. Saat beli makan di kantin kampus Taiwan, kalimat mana yang artinya: "Apakah di dalamnya ada daging babi?"</div>
+        <div class="opts">
+          
+          <button class="opt-btn" onclick="checkAns(this, 'A', 'C')">
+            <strong>A.</strong> 這個多少錢？<br><small>Zhège duōshǎo qián?</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'B', 'C')">
+            <strong>B.</strong> 請問有清真認證嗎？<br><small>Qǐngwèn yǒu qīngzhēn rènzhèng ma?</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'C', 'C')">
+            <strong>C.</strong> 這個裡面有豬肉嗎？<br><small>Zhège lǐmiàn yǒu zhūròu ma?</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'D', 'C')">
+            <strong>D.</strong> 我要外帶，謝謝。<br><small>Wǒ yào wàidài, xièxie.</small>
+          </button>
+          
+        </div>
+        <div class="feedback" data-note="Jawaban benar: C — 這個裡面有豬肉嗎？ (豬肉 = daging babi, 豬油 = minyak babi)."></div>
+      </div>
+      
+      <div class="quiz-box">
+        <div class="quiz-q">2. Jika ingin mencari mushola / ruang shalat di kampus atau stasiun Taiwan, papan penunjuk mana yang dicari?</div>
+        <div class="opts">
+          
+          <button class="opt-btn" onclick="checkAns(this, 'A', 'B')">
+            <strong>A.</strong> 圖書館<br><small>Túshūguǎn</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'B', 'B')">
+            <strong>B.</strong> 祈禱室<br><small>Qídǎoshì</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'C', 'B')">
+            <strong>C.</strong> 學生宿舍<br><small>Xuéshēng sùshè</small>
+          </button>
+          
+          <button class="opt-btn" onclick="checkAns(this, 'D', 'B')">
+            <strong>D.</strong> 實驗室<br><small>Shíyànshì</small>
+          </button>
+          
+        </div>
+        <div class="feedback" data-note="Jawaban benar: B — 祈禱室 (Qídǎoshì = Prayer Room / Mushola). 清真寺 (Qīngzhēnsì) = Masjid."></div>
+      </div>
+      
+    </section>
+
+    <section class="reveal">
+      <h2>Media Sosial & Kanal Resmi APICT</h2>
+      <div class="grid">
+        <a class="social-btn" href="https://apict-taiwan.org" target="_blank"><strong>WEBSITE RESMI</strong>apict-taiwan.org</a>
+        <a class="social-btn" href="https://www.instagram.com/generustaiwan/" target="_blank"><strong>INSTAGRAM</strong>@generustaiwan</a>
+        <a class="social-btn" href="https://www.tiktok.com/@generustaiwan" target="_blank"><strong>TIKTOK</strong>@generustaiwan</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>الْحَمْدُ لِلَّهِ جَزَاكُمُ اللَّهُ خَيْرًا — ASSALAMUALAIKUM TAIWAN 2027 • APICT (台灣伊斯蘭文化促進協會)</footer>
+
+  <script>
+    gsap.from(".hero-anim", { y: 24, opacity: 0, duration: 0.75, stagger: 0.16, ease: "power2.out" });
+    gsap.from(".reveal", { y: 28, opacity: 0, duration: 0.7, stagger: 0.2, delay: 0.25, ease: "power2.out" });
+    function checkAns(btn, chosen, correct) {
+      const box = btn.closest(".quiz-box");
+      box.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("correct", "wrong"));
+      const fb = box.querySelector(".feedback");
+      const baseNote = fb.dataset.note;
+      if (chosen === correct) {
+        btn.classList.add("correct");
+        fb.style.background = "#E7F4EC"; fb.style.color = "#1B6B43";
+        fb.textContent = "✓ Tepat! " + baseNote;
+      } else {
+        btn.classList.add("wrong");
+        fb.style.background = "#FDECEC"; fb.style.color = "#B42318";
+        fb.textContent = "✗ Belum tepat. " + baseNote;
+      }
+      fb.style.display = "block";
+    }
+  </script>
+</body>
+</html>
